@@ -1,0 +1,75 @@
+AYUSHMAN BHARAT - PRADHAN MANTRI JAN AROGYA YOJANA (PM-JAY)
+=============================================================
+
+OVERVIEW
+--------
+Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB PM-JAY) is a
+flagship health insurance scheme of the Government of India that aims to
+provide free access to healthcare for economically vulnerable families. It
+is one of the world's largest government-funded health assurance schemes.
+
+ELIGIBILITY
+-----------
+1. Eligibility is determined based on deprivation and occupational
+   criteria from the Socio-Economic Caste Census (SECC) 2011 database,
+   for both rural and urban areas.
+2. In rural areas, families are automatically included if they fall under
+   at least one of the following deprivation categories: households
+   without a shelter, destitute/living on alms, manual scavenger families,
+   primitive tribal groups, legally released bonded labourers, and similar
+   categories.
+3. In urban areas, eligibility is based on occupational categories such as
+   rag pickers, beggars, domestic workers, street vendors, construction
+   workers, and similar informal-sector occupations.
+4. There is no cap on family size, age, or gender under the scheme.
+5. Families already covered under State health insurance schemes with
+   which PM-JAY has been integrated are also eligible.
+6. Eligibility can be verified using the beneficiary's name, ration card
+   number, or mobile number through the official PM-JAY portal or the
+   national toll-free helpline.
+
+BENEFITS
+--------
+1. Each eligible family receives health cover of up to Rs. 5 lakh per year
+   for secondary and tertiary care hospitalization.
+2. The cover is provided on a family floater basis, meaning any member of
+   the family can use the full or part of the annual limit.
+3. Coverage includes pre-hospitalization and post-hospitalization expenses,
+   medicines, diagnostics, and daycare procedures across more than 1,900
+   medical packages.
+4. Treatment can be availed cashlessly at any empanelled public or private
+   hospital across India, regardless of the beneficiary's home state.
+5. Pre-existing diseases are covered from day one of enrollment.
+
+REQUIRED DOCUMENTS
+------------------
+1. Aadhaar card of the beneficiary and family members.
+2. Ration card or family ID showing household composition.
+3. Income certificate or SECC verification proof, where applicable.
+4. Valid mobile number for OTP verification and e-card generation.
+5. Recent passport-size photograph, if required by the empanelled
+   hospital's Ayushman Mitra desk.
+
+APPLICATION PROCESS
+--------------------
+1. Check eligibility online via the official PM-JAY portal or the toll-free
+   helpline (14555) using name, ration card number, or mobile number.
+2. If eligible, visit the nearest Common Service Centre (CSC) or an
+   empanelled hospital's Ayushman Mitra help desk with identity documents.
+3. Complete e-KYC (Aadhaar-based verification) to generate the Ayushman
+   Card (also called the PM-JAY e-card).
+4. Once the card is issued, cashless treatment can be availed directly at
+   any empanelled hospital by presenting the Ayushman Card and Aadhaar.
+5. No separate claim submission is required from the beneficiary; billing
+   is settled directly between the hospital and the scheme's insurer/trust.
+
+IMPORTANT NOTES
+---------------
+- There is no premium or enrollment fee for eligible beneficiaries; the
+  scheme is entirely funded by the government.
+- Beneficiaries should always verify that a hospital is "PM-JAY empanelled"
+  before starting treatment to ensure cashless coverage.
+- Fraudulent claims or misuse of the Ayushman Card can lead to suspension
+  of benefits and legal action.
+- The beneficiary list is periodically updated; families not currently
+  listed can request a review through their local Common Service Centre.

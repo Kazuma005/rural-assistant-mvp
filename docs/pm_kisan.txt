@@ -1,0 +1,84 @@
+PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN)
+=============================================
+
+OVERVIEW
+--------
+Pradhan Mantri Kisan Samman Nidhi, commonly known as PM-KISAN, is a central
+sector scheme launched by the Government of India to provide income support
+to all landholding farmer families in the country. The scheme is funded
+entirely by the Government of India and is implemented through the
+Department of Agriculture and Farmers Welfare.
+
+ELIGIBILITY
+-----------
+1. All landholding farmer families, subject to certain exclusions, are
+   eligible for benefits under this scheme.
+2. A "family" is defined as husband, wife, and minor children who own
+   cultivable land as per land records of the concerned State or Union
+   Territory.
+3. Small and marginal farmer families with combined landholding up to
+   2 hectares are the primary intended beneficiaries.
+4. The following categories are EXCLUDED from the scheme, irrespective of
+   landholding size:
+   - Institutional landholders.
+   - Farmer families with one or more members who are current or former
+     holders of constitutional posts.
+   - Farmer families with one or more members who are current or former
+     Ministers, MPs, MLAs, MLCs, or mayors of municipal corporations.
+   - Farmer families with one or more members who are current or retired
+     officers/employees of Central or State Government (excluding
+     Multi-Tasking Staff / Class IV / Group D employees).
+   - All persons who paid income tax in the last assessment year.
+   - Professionals such as doctors, engineers, lawyers, chartered
+     accountants, and architects registered with professional bodies and
+     carrying out practice.
+   - Persons receiving a monthly pension of Rs. 10,000 or more (excluding
+     Multi-Tasking Staff / Class IV / Group D employees).
+
+BENEFITS
+--------
+1. Eligible farmer families receive an income support of Rs. 6,000 per
+   year.
+2. The amount is paid in three equal installments of Rs. 2,000 each, every
+   four months.
+3. The benefit amount is transferred directly to the bank accounts of
+   beneficiaries through Direct Benefit Transfer (DBT).
+4. There is no repayment obligation; this is a direct income support
+   scheme, not a loan.
+
+REQUIRED DOCUMENTS
+------------------
+1. Aadhaar card of the applicant (mandatory for most states).
+2. Land ownership documents/records (khatauni, khasra, or equivalent
+   revenue records) showing the applicant as a landholder.
+3. Bank account passbook or a cancelled cheque showing account number and
+   IFSC code.
+4. Passport-size photograph of the applicant.
+5. Citizenship certificate or other proof of Indian citizenship, if
+   requested by the local revenue authority.
+6. Mobile number linked to Aadhaar, for OTP-based verification.
+
+APPLICATION PROCESS
+--------------------
+1. Self-registration can be done online via the official PM-KISAN portal
+   using Aadhaar number and basic land details.
+2. Alternatively, farmers can approach the local Common Service Centre
+   (CSC) or the village-level Patwari/Revenue Officer/Nodal Officer for
+   assisted registration.
+3. The applicant's details are verified against land records by the State
+   Government's designated nodal officer.
+4. Once verified and approved, the beneficiary is added to the PM-KISAN
+   database and installments begin from the next disbursal cycle.
+5. Applicants can check their registration and payment status online using
+   their Aadhaar number, mobile number, or bank account number.
+
+IMPORTANT NOTES
+---------------
+- Aadhaar-based payments are mandatory in most states to prevent duplicate
+  or fraudulent claims.
+- Beneficiaries must keep their bank account active and their Aadhaar
+  linked to receive timely installments.
+- Any change in land ownership or family status should be updated promptly
+  through the local revenue office to avoid disruption of benefits.
+- The scheme is reviewed periodically, and eligibility criteria/exclusion
+  lists may be revised by the government from time to time.

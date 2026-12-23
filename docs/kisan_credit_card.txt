@@ -1,0 +1,72 @@
+KISAN CREDIT CARD (KCC)
+=============================================================
+
+OVERVIEW
+--------
+The Kisan Credit Card (KCC) scheme provides farmers with timely access to
+a revolving line of credit for crop production and allied agricultural
+needs, at subsidized interest rates. Unlike a term loan, a KCC functions
+more like a credit card or overdraft: the farmer draws down funds as
+needed during the crop cycle (for seeds, fertilizer, pesticides, labour)
+and repays after harvest, then can draw again the following season without
+reapplying from scratch.
+
+ELIGIBILITY
+-----------
+1. Individual farmers, tenant farmers, sharecroppers, and self-help group
+   members engaged in crop production are eligible.
+2. Members of joint liability groups and farmer producer organizations may
+   also apply.
+3. No strict minimum landholding is required, but the credit limit is
+   calculated based on the crop being grown and the area under
+   cultivation.
+4. Existing loan defaulters with unresolved overdue amounts on other
+   agricultural loans may face restrictions until those are regularized.
+
+BENEFITS
+--------
+1. Credit limit up to Rs. 3,00,000 for most applicants, sized to seasonal
+   input costs.
+2. Significantly subsidized interest rate, typically around 4% per annum
+   for prompt repayment within the due period (compared to 8-9% for
+   general agriculture loans).
+3. Revolving structure - funds can be redrawn after repayment without a
+   fresh application each season.
+4. Often bundled with personal accident insurance cover for the
+   cardholder at nominal or no extra cost.
+5. Works well alongside PM-KISAN income support: PM-KISAN provides a
+   fixed annual amount regardless of the crop cycle, while KCC provides
+   flexible working capital exactly when seasonal expenses (seeds,
+   fertilizer) are due.
+
+REQUIRED DOCUMENTS
+------------------
+1. Aadhaar card.
+2. Land ownership or cultivation records (khatauni/khasra, or tenancy/
+   sharecropping agreement).
+3. Passport-size photograph.
+4. Bank account details.
+5. Details of crops grown and cropping pattern (for credit limit
+   calculation).
+
+APPLICATION PROCESS
+--------------------
+1. Provide details of the crops grown and the area under cultivation.
+2. The credit limit is calculated based on standard cost norms for the
+   applicant's crops and area.
+3. Application is submitted and reviewed ("Under Review").
+4. Once approved, the credit line is activated and can be drawn upon as
+   needed during the crop season.
+5. Repayment is expected after harvest/sale of produce, within the
+   interest-subvention window to retain the subsidized rate.
+
+IMPORTANT NOTES
+---------------
+- Repaying within the due period is important - delayed repayment loses
+  the interest subsidy and reverts to the standard commercial rate.
+- KCC is best suited to routine, recurring seasonal costs (seeds,
+  fertilizer, crop inputs) rather than one-time capital investments like
+  equipment purchase or irrigation infrastructure, which are better suited
+  to an Agriculture Term Loan.
+- A farmer already receiving PM-KISAN payments is not disqualified from
+  also holding a KCC - the two serve different, complementary purposes.

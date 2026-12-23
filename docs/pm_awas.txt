@@ -1,0 +1,85 @@
+PRADHAN MANTRI AWAS YOJANA (PM AWAS YOJANA / PMAY)
+=====================================================
+
+OVERVIEW
+--------
+Pradhan Mantri Awas Yojana (PMAY) is a Government of India housing scheme
+that aims to provide affordable, "pucca" (permanent) housing to eligible
+urban and rural households. It has two components: PMAY-Urban (PMAY-U) for
+cities and towns, and PMAY-Gramin (PMAY-G) for rural areas.
+
+ELIGIBILITY
+-----------
+1. The applicant or any member of their family should not already own a
+   pucca house anywhere in India.
+2. Applicants are categorized into Economically Weaker Section (EWS), Low
+   Income Group (LIG), and Middle Income Group (MIG-I/MIG-II) based on
+   annual household income:
+   - EWS: annual household income up to Rs. 3 lakh.
+   - LIG: annual household income between Rs. 3 lakh and Rs. 6 lakh.
+   - MIG-I: annual household income between Rs. 6 lakh and Rs. 12 lakh.
+   - MIG-II: annual household income between Rs. 12 lakh and Rs. 18 lakh.
+3. For PMAY-Gramin, priority is given to households identified as houseless
+   or living in kutcha (temporary) houses as per the Socio-Economic Caste
+   Census (SECC) and subsequent Awaas+ surveys.
+4. Preference is given to widows, persons with disabilities, senior
+   citizens, Scheduled Castes/Scheduled Tribes, and other vulnerable
+   groups within the eligible income categories.
+5. A household can benefit from PMAY only once; families that have already
+   availed housing assistance under this or a similar central scheme are
+   not eligible again.
+
+BENEFITS
+--------
+1. Credit-Linked Subsidy Scheme (CLSS): eligible EWS/LIG/MIG applicants
+   taking a home loan receive an interest subsidy of up to 6.5%, credited
+   upfront to the loan account, reducing the effective loan burden.
+2. Direct financial assistance for construction of a new house is provided
+   to eligible beneficiaries under PMAY-Gramin, along with convergence
+   support for toilets, LPG connections, and electricity under other
+   government schemes.
+3. In-situ slum redevelopment and affordable housing in partnership models
+   are available under PMAY-Urban for eligible slum dwellers.
+4. Beneficiaries also receive support in obtaining basic civic
+   infrastructure such as water supply, sewerage, and road connectivity for
+   the constructed/purchased house, subject to local implementation.
+
+REQUIRED DOCUMENTS
+------------------
+1. Aadhaar card of the applicant and co-applicants (spouse, if any).
+2. Income certificate or self-declaration of annual household income.
+3. Proof of not owning a pucca house (self-declaration/affidavit).
+4. Bank account details for direct benefit transfer or loan subsidy
+   crediting.
+5. Address proof and, where applicable, land ownership or allotment
+   documents for the site of construction.
+6. Passport-size photographs of the applicant.
+
+APPLICATION PROCESS
+--------------------
+1. Applicants can apply online through the official PMAY portal by
+   selecting the relevant component (Urban or Gramin) and entering Aadhaar
+   and income details.
+2. Alternatively, applications can be submitted through the local Urban
+   Local Body (ULB) office (for PMAY-U) or the Gram Panchayat/Block office
+   (for PMAY-G).
+3. Submitted applications undergo income and document verification by the
+   implementing agency.
+4. Once approved, EWS/LIG/MIG applicants availing a home loan can approach
+   any participating bank or housing finance company to claim the CLSS
+   interest subsidy at the time of loan disbursement.
+5. For direct construction assistance under PMAY-Gramin, funds are released
+   in installments linked to construction progress, verified through
+   geo-tagged photographs.
+
+IMPORTANT NOTES
+---------------
+- The interest subsidy under CLSS is a one-time benefit and is credited
+  upfront; it is not a recurring monthly payment.
+- Beneficiaries must complete construction within the timeline specified
+  by the implementing agency to remain eligible for subsequent installments.
+- Providing false income or property ownership declarations can lead to
+  disqualification and recovery of disbursed benefits.
+- Scheme guidelines, income slabs, and subsidy rates are periodically
+  revised by the Ministry of Housing and Urban Affairs / Ministry of Rural
+  Development.

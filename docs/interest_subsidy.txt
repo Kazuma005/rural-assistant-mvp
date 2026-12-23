@@ -1,0 +1,56 @@
+INTEREST SUBSIDY (INTEREST SUBVENTION SCHEME)
+=============================================================
+
+OVERVIEW
+--------
+The Interest Subvention Scheme reduces the effective interest rate farmers
+pay on short-term agricultural loans, including Kisan Credit Card
+drawdowns, by having the government cover part of the interest cost on
+the lender's behalf - provided the loan is repaid within the stipulated
+period. It exists to keep short-term crop credit affordable and to
+encourage timely repayment.
+
+ELIGIBILITY
+-----------
+1. Available to farmers holding a Kisan Credit Card or a short-term crop
+   loan up to a specified limit (commonly up to Rs. 3,00,000).
+2. Applies only to loans used for crop production and related working
+   capital - not to term loans for equipment or non-farm Mudra loans.
+3. The full subsidy benefit requires repayment within the due date; a
+   further "prompt repayment incentive" may reduce the effective rate
+   even more for farmers who repay early or on time.
+
+BENEFITS
+--------
+1. Reduces the effective interest rate on eligible short-term crop loans
+   from the standard commercial rate (around 9%) down to approximately
+   4% per annum for prompt repayment.
+2. Automatically applied by the lending institution at the time of
+   interest calculation - farmers do not need to separately apply for
+   the subsidy itself, only for the underlying loan (e.g. KCC).
+3. Makes routine seasonal borrowing (seeds, fertilizer, labour) far
+   cheaper than it would otherwise be, improving farm cash flow.
+
+REQUIRED DOCUMENTS
+------------------
+1. No separate documentation is required beyond what's needed for the
+   underlying loan (e.g. Kisan Credit Card) - the subsidy is applied
+   automatically by the lender.
+
+APPLICATION PROCESS
+--------------------
+1. Apply for and be approved for an eligible short-term crop loan or
+   Kisan Credit Card.
+2. Repay within the stipulated period (typically within one year of
+   disbursement, or as specified by the lender) to retain the subsidized
+   rate.
+3. The lender adjusts the interest charged automatically; no separate
+   subsidy claim is needed from the borrower.
+
+IMPORTANT NOTES
+---------------
+- Missing the repayment deadline means losing the subsidy retroactively
+  for that loan cycle, reverting to the standard commercial interest rate.
+- This subsidy applies to the interest rate on an existing eligible loan;
+  it is not a loan or cash benefit by itself, and does not apply to
+  Agriculture Term Loans or PM Mudra loans.
